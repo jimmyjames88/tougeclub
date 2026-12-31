@@ -218,3 +218,9 @@ python3 -m http.server 3000 --directory dist
 Open [localhost on port 3000](http://localhost:3000/). The build generates a single self-contained HTML file. Browser JavaScript uses Canvas 2D, Web Audio and native storage. The test suite includes a controller that drives all twelve events at tiers 1 and 5 and tests all three deliveries and five sprint routes with the stock AE86. It also checks traffic continuity, roadside clearance, checkpoint timing, drift recovery, garage access, per-car purchases and save migration.
 
 The build embeds Barlow, Barlow Condensed, Anton and Racing Sans One through Fontsource, plus a Japanese character subset of Noto Sans CJK. Font licenses are included in the built file and the Noto license is in `src/Japan.LICENSE`.
+
+## GitHub Pages
+
+In the repository's **Settings → Pages**, set **Source** to **GitHub Actions**. Pushes to `master` and manual runs of the **Deploy game to GitHub Pages** workflow install dependencies, run the tests, build the game and deploy `dist` to Pages. The workflow's deployment link gives the published address; for this repository it is normally https://jimmyjames88.github.io/tougeclub/.
+
+Saves on the Pages address are separate from saves on other addresses or local files.
