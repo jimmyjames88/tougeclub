@@ -1,0 +1,20 @@
+{
+  "name": "touge-club",
+  "version": "1.0.0",
+  "description": "A single-player pixel-art driving game set in a fictional region of Japan",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "devDependencies": {
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/barlow": "^6.0.1",
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/racing-sans-one": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3"
+  }
+}
